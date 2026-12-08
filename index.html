@@ -1,0 +1,675 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arora's Bakers &amp; Snacks Corner · Saket, Meerut</title>
+  <meta
+    name="description"
+    content="Arora's Bakers & Snacks Corner in Saket, Meerut — neighborhood bakery offering fresh pastries, custom celebration cakes, and hearty daily snacks."
+  />
+
+  <!-- Google Fonts: Lora (headings), Bellefair (editorial display), DM Sans (Avenir Next match) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bellefair&family=DM+Sans:ital,opsz,wght@0,9..40,400..600;1,9..40,400..600&family=Lora:ital,wght@0,400..600;1,400..600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Sticky Transparent-to-Solid Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#top" class="brand-mark" aria-label="Arora's Bakers & Snacks Corner Home">
+        <svg class="brand-crest" viewBox="0 0 44 44" width="38" height="38" aria-hidden="true">
+          <circle cx="22" cy="22" r="20" fill="none" stroke="currentColor" stroke-width="1.25" />
+          <path d="M13 28 L22 12 L31 28 M16.5 22.5 H27.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+          <circle cx="22" cy="31.5" r="1.4" fill="currentColor" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Arora's</span>
+          <span class="brand-sub">Bakers &amp; Snacks · Saket</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="#pastries">Cakes &amp; Pastries</a></li>
+          <li><a href="#snacks">Snacks Corner</a></li>
+          <li><a href="#occasions">Custom Cakes</a></li>
+          <li><a href="#bulk">Bulk Orders</a></li>
+          <li><a href="#offers">Bestsellers</a></li>
+          <li><a href="#saket-map">Saket</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <span class="hours-pill" title="Store Hours">Open · Till 9 PM</span>
+        <button type="button" class="btn-header-cta" data-open-order>Order</button>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <div class="mobile-drawer-inner">
+      <ul class="mobile-nav-list">
+        <li><a href="#pastries">Cakes &amp; Pastries</a></li>
+        <li><a href="#snacks">Snacks Corner</a></li>
+        <li><a href="#bulk">Bulk &amp; Events</a></li>
+        <li><a href="#occasions">Custom Cakes</a></li>
+        <li><a href="#offers">Signature Bestsellers</a></li>
+        <li><a href="#saket-map">Saket Neighborhood</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+      <div class="mobile-drawer-meta">
+        <p>XPRC+5WW, Manoranjan Park, Saket, Meerut 250001</p>
+        <p><a href="tel:+917060808808">+91 70608 08808</a> · Open daily till 9:00 PM</p>
+        <button type="button" class="btn btn-primary" data-open-order>Place a Cake / Snack Order</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- 1. Full-Bleed Atmospheric Hero -->
+    <section class="hero" aria-label="Welcome to Arora's Bakers & Snacks Corner">
+      <div class="hero-media">
+        <img
+          src="https://lh3.googleusercontent.com/-zurAoVcZRIHxydZ1xSiQFhbrwAON__sfbqVznbZ0H5RYsOEoyCr9j4IR_E6oHiGf7ivyK7C5jVIojWiTEqQF7m1jQ=w1600-rw"
+          onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1759282336232-140500b6a877?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';"
+          alt="Arora's Bakers & Snacks Corner in Saket, Meerut"
+          referrerpolicy="no-referrer"
+          class="hero-img"
+          data-parallax="0.16"
+        />
+        <div class="hero-overlay"></div>
+      </div>
+
+      <div class="hero-content container">
+        <p class="hero-eyebrow hero-stagger">Manoranjan Park · Saket, Meerut</p>
+        <h1 class="hero-title hero-stagger">
+          Freshly Baked Pastries<br />
+          <em>&amp; Hearty Daily Snacks</em>
+        </h1>
+        <p class="hero-lead hero-stagger">
+          Your neighborhood corner in Civil Lines, Saket for celebration cakes, crisp patties, and warm evening bites.
+        </p>
+        <div class="hero-cta-group hero-stagger">
+          <button type="button" class="btn btn-light" data-open-order>Order a Cake</button>
+          <a href="#offers" class="btn btn-ghost-light">Explore Bestsellers</a>
+        </div>
+      </div>
+
+      <div class="hero-bottom-bar container hero-stagger">
+        <div class="hero-contact-links">
+          <a href="tel:+917060808808">+91 70608 08808</a>
+          <span aria-hidden="true">·</span>
+          <span>Open Daily · Closes 9:00 PM</span>
+        </div>
+        <a href="#pastries" class="scroll-cue" aria-label="Scroll to bakery showcase">
+          <span>Discover</span>
+          <span class="scroll-line"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- 2. Editorial Showcase 1: Fresh Cakes & Pastries -->
+    <section id="pastries" class="section section-light">
+      <div class="container editorial-split">
+        <div class="editorial-copy reveal">
+          <p class="eyebrow">Fresh From Our Oven</p>
+          <h2>Cakes &amp; Pastries</h2>
+          <p>
+            At Arora's Bakers &amp; Snacks Corner, every morning begins with whipped cream sponges, rich Belgian-style truffle glazes, and neighborhood favorites crafted with care.
+          </p>
+          <p>
+            From our beloved Pineapple and Red Velvet pastries to Butterscotch, Black Forest, and 100% eggless celebration cakes, every slice is chilled fresh for takeaway or same-day delivery in Meerut.
+          </p>
+          <div class="cta-row">
+            <a href="#offers" class="btn btn-outline">View Menu</a>
+            <button type="button" class="btn btn-primary" data-open-order data-item="Custom Celebration Cake">
+              Order a Cake
+            </button>
+          </div>
+        </div>
+
+        <div class="editorial-media reveal" data-delay="120">
+          <figure class="media-frame ratio-4-3">
+            <img
+              src="https://images.unsplash.com/photo-1768057044212-e162077adbbb?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="Chilled bakery pastry case filled with red velvet, cream, and chocolate pastries"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Editorial Showcase 2: Hearty Snacks Corner (Cream Background, Reversed) -->
+    <section id="snacks" class="section section-cream">
+      <div class="container editorial-split editorial-split--reverse">
+        <div class="editorial-media reveal">
+          <figure class="media-frame ratio-4-3">
+            <img
+              src="https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy,f_auto,q_auto,w_720,h_420,c_fill/xkm4ykjlhv1xp1qrmq1d"
+              onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1761051970492-0d54d728e3e3?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D';"
+              alt="Hearty Indian bakery snacks, patties, and burgers prepared fresh at Arora's Bakers & Snacks"
+              referrerpolicy="no-referrer"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+
+        <div class="editorial-copy reveal" data-delay="120">
+          <p class="eyebrow">Tea-Time &amp; Evening Bites</p>
+          <h2>Snacks Corner</h2>
+          <p>
+            Beyond the pastry counter, Arora's is Saket's go-to stop for quick, satisfying comfort food—flaky golden Aloo Patties (₹20), spiced Paneer Patties (₹30), classic Veg Hot Dogs, and toasted Cheese Burgers (₹60).
+          </p>
+          <p>
+            Whether you are stopping by after work or picking up snacks for family at home, our counter serves warm portions quickly and courteously until 9:00 PM.
+          </p>
+          <div class="cta-row">
+            <button type="button" class="btn btn-outline" data-open-order data-item="Evening Snack Box">
+              Pre-Order Snacks
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Editorial Showcase 3: Bulk & Neighborhood Events -->
+    <section id="bulk" class="section section-light">
+      <div class="container editorial-split">
+        <div class="editorial-copy reveal">
+          <p class="eyebrow">Gatherings &amp; Offices</p>
+          <h2>Bulk &amp; Event Boxes</h2>
+          <p>
+            Hosting an office meeting, tuition celebration, or family get-together around Civil Lines and Saket? We prepare neatly packed snack boxes pairing crisp patties, sandwiches, brownies, and chilled pastries.
+          </p>
+          <p>
+            Pre-order your exact headcount ahead of time for guaranteed oven-fresh readiness and hassle-free pickup or local Meerut delivery.
+          </p>
+          <div class="cta-row">
+            <button type="button" class="btn btn-outline" data-open-order data-item="Bulk Event Box">
+              Enquire for Bulk Orders
+            </button>
+          </div>
+        </div>
+
+        <div class="editorial-media reveal" data-delay="120">
+          <figure class="media-frame ratio-4-3">
+            <img
+              src="https://images.unsplash.com/photo-1708915965854-0233a084210a?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="Freshly baked pastries and savory rolls arranged in a bakery display counter"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Triptych Showcase: Custom Cakes & Occasions (Cream Background) -->
+    <section id="occasions" class="section section-cream">
+      <div class="container">
+        <div class="editorial-split editorial-split--top">
+          <div class="editorial-copy reveal">
+            <p class="eyebrow">Birthdays · Anniversaries · Weddings</p>
+            <h2>Custom Cakes &amp; Occasions</h2>
+          </div>
+          <div class="editorial-copy reveal" data-delay="100">
+            <p>
+              Mark life's sweetest milestones with bespoke tiered cakes, eggless photo cakes, and personalized birthday flavours crafted to order. Tell us your theme, weight, and message—and pick it up fresh on the day of your celebration.
+            </p>
+            <div class="cta-row">
+              <button type="button" class="btn btn-outline" data-open-order data-item="Custom Birthday / Anniversary Cake">
+                Customize Your Cake
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="triptych-grid">
+          <figure class="media-frame ratio-3-4 reveal">
+            <img
+              src="https://images.unsplash.com/photo-1568827999250-3f6afff96e66?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1yZWxhdGVkfDE4fHx8ZW58MHx8fHx8"
+              alt="Fresh cream celebration cake garnished with berries"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="media-frame ratio-3-4 reveal" data-delay="100">
+            <img
+              src="https://images.unsplash.com/photo-1785517607370-4fa07d35027f?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              alt="Rich Belgian chocolate ganache layered celebration cake"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="media-frame ratio-3-4 reveal" data-delay="200">
+            <img
+              src="https://images.unsplash.com/photo-1684436060012-db6da717e7c7?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="Dark chocolate berry cake on ceramic platter"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Signature Bestsellers & Offers Carousel -->
+    <section id="offers" class="section section-sand">
+      <div class="container">
+        <div class="carousel-header">
+          <div class="reveal">
+            <p class="eyebrow">Signature Menu</p>
+            <h2>Neighborhood<br /><em>Favorites</em></h2>
+          </div>
+          <div class="carousel-header-right reveal" data-delay="100">
+            <p>
+              Our most-loved cakes, pastries, and daily snacks across Saket &amp; Civil Lines—freshly stocked and ready for takeaway or quick delivery.
+            </p>
+            <div class="carousel-controls" aria-label="Bestsellers slider controls">
+              <button type="button" class="carousel-btn" id="carouselPrev" aria-label="Previous item">
+                <span aria-hidden="true">&#8592;</span>
+              </button>
+              <button type="button" class="carousel-btn" id="carouselNext" aria-label="Next item">
+                <span aria-hidden="true">&#8594;</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-viewport" id="carouselViewport">
+          <div class="carousel-track" id="carouselTrack">
+            <article class="offer-card">
+              <div class="offer-media ratio-4-3">
+                <img
+                  src="https://images.unsplash.com/photo-1785517607370-4fa07d35027f?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                  alt="Belgian Chocolate Truffle Cake"
+                  loading="lazy"
+                />
+                <span class="offer-price">₹599</span>
+              </div>
+              <div class="offer-body">
+                <h3>Belgian Chocolate Truffle</h3>
+                <p>Velvety dark chocolate ganache over moist cocoa sponge. Available 100% eggless.</p>
+                <button type="button" class="offer-link" data-open-order data-item="Chocolate Truffle Cake (₹599)">Order this cake →</button>
+              </div>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-media ratio-4-3">
+                <img
+                  src="https://images.unsplash.com/photo-1761751361780-4acacf546346?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                  alt="Red Velvet and Cream Frosted Pastries"
+                  loading="lazy"
+                />
+                <span class="offer-price">From ₹40</span>
+              </div>
+              <div class="offer-body">
+                <h3>Pineapple &amp; Red Velvet Pastries</h3>
+                <p>Light, fluffy sponge layers with tangy pineapple compote or rich cream-cheese frosting.</p>
+                <button type="button" class="offer-link" data-open-order data-item="Pineapple & Red Velvet Pastry Box">Add to order →</button>
+              </div>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-media ratio-4-3">
+                <img
+                  src="https://images.unsplash.com/photo-1761051970492-0d54d728e3e3?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                  alt="Crispy Golden Indian Patties & Evening Snacks"
+                  loading="lazy"
+                />
+                <span class="offer-price">₹20 – ₹60</span>
+              </div>
+              <div class="offer-body">
+                <h3>Aloo &amp; Paneer Patties · Hot Dog</h3>
+                <p>Flaky puff pastry stuffed with spiced potato or paneer, alongside Veg Hot Dogs &amp; Cheese Burgers.</p>
+                <button type="button" class="offer-link" data-open-order data-item="Patties & Snack Combo">Order snacks →</button>
+              </div>
+            </article>
+
+            <article class="offer-card">
+              <div class="offer-media ratio-4-3">
+                <img
+                  src="https://images.unsplash.com/photo-1684436060012-db6da717e7c7?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                  alt="Black Forest and Chocolate Celebration Cake"
+                  loading="lazy"
+                />
+                <span class="offer-price">₹499</span>
+              </div>
+              <div class="offer-body">
+                <h3>Black Forest &amp; Butterscotch</h3>
+                <p>Cherry-soaked chocolate sponge with whipped cream, or crunchy praline butterscotch layers.</p>
+                <button type="button" class="offer-link" data-open-order data-item="Black Forest / Butterscotch Cake (₹499)">Order this cake →</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Saket Neighborhood & Interactive Landmark Map -->
+    <section id="saket-map" class="section section-light">
+      <div class="container neighborhood-grid">
+        <div class="neighborhood-copy reveal">
+          <p class="eyebrow">Civil Lines · Meerut</p>
+          <h2>Saket</h2>
+          <p>
+            Tucked beside Manoranjan Park in the heart of Saket, Arora's Bakers &amp; Snacks Corner sits in one of Meerut's most vibrant residential and academic neighborhoods.
+          </p>
+          <p>
+            Easily reachable from Civil Lines, Meerut Cantt, and Begum Bridge, our corner shop welcomes morning cake pickups, school-hour snack stops, and evening family visits every day until 9:00 PM.
+          </p>
+
+          <div class="landmark-detail" id="landmarkDetail">
+            <span class="landmark-badge">Selected Pin</span>
+            <h3 id="landmarkTitle">Arora's Bakers &amp; Snacks Corner</h3>
+            <p id="landmarkDesc">XPRC+5WW, Manoranjan Park, Saket (117/4 Civil Lines), Meerut, Uttar Pradesh 250001 · Open daily till 9:00 PM.</p>
+          </div>
+
+          <div class="cta-row">
+            <a
+              href="https://www.google.com/maps/search/?api=1&query=XPRC%2B5WW%2C+Saket%2C+Meerut%2C+Uttar+Pradesh+250001"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Open in Google Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="neighborhood-map-wrap reveal" data-delay="120">
+          <div class="saket-map" role="region" aria-label="Interactive neighborhood map of Saket, Meerut">
+            <!-- Stylized street grid lines -->
+            <svg class="map-streets" viewBox="0 0 520 420" aria-hidden="true">
+              <path d="M20 90 Q180 110 340 75 T500 95" fill="none" stroke="#d9cdb7" stroke-width="4" />
+              <path d="M30 220 Q210 195 360 240 T505 215" fill="none" stroke="#d9cdb7" stroke-width="5" />
+              <path d="M55 345 Q240 315 470 355" fill="none" stroke="#d9cdb7" stroke-width="3" />
+              <path d="M135 20 Q155 190 120 400" fill="none" stroke="#d9cdb7" stroke-width="4" />
+              <path d="M290 15 Q275 210 315 405" fill="none" stroke="#d9cdb7" stroke-width="5" />
+              <path d="M415 35 Q400 220 435 390" fill="none" stroke="#d9cdb7" stroke-width="3" />
+              <rect x="195" y="135" width="75" height="58" rx="4" fill="#f8f3e8" stroke="#d9cdb7" stroke-width="1.5" />
+            </svg>
+
+            <button
+              type="button"
+              class="map-pin is-primary is-active"
+              style="left: 53%; top: 52%;"
+              data-pin-title="Arora's Bakers & Snacks Corner"
+              data-pin-desc="XPRC+5WW, Manoranjan Park, Saket (117/4 Civil Lines), Meerut 250001 · Call +91 70608 08808 · Closes 9:00 PM."
+            >
+              <span class="pin-dot"></span>
+              <span class="pin-label">Arora's Bakers</span>
+            </button>
+
+            <button
+              type="button"
+              class="map-pin"
+              style="left: 44%; top: 38%;"
+              data-pin-title="Manoranjan Park, Saket"
+              data-pin-desc="Green neighborhood landmark right beside our bakery entrance—easy parking and evening walk access."
+            >
+              <span class="pin-dot"></span>
+              <span class="pin-label">Manoranjan Park</span>
+            </button>
+
+            <button
+              type="button"
+              class="map-pin"
+              style="left: 26%; top: 24%;"
+              data-pin-title="Civil Lines"
+              data-pin-desc="Just minutes away via Civil Lines—convenient for quick Swiggy orders or takeaway pickups."
+            >
+              <span class="pin-dot"></span>
+              <span class="pin-label">Civil Lines</span>
+            </button>
+
+            <button
+              type="button"
+              class="map-pin"
+              style="left: 74%; top: 28%;"
+              data-pin-title="Meerut Cantt"
+              data-pin-desc="Short drive from Meerut Cantt for custom birthday cakes and celebration boxes."
+            >
+              <span class="pin-dot"></span>
+              <span class="pin-label">Meerut Cantt</span>
+            </button>
+
+            <button
+              type="button"
+              class="map-pin"
+              style="left: 28%; top: 76%;"
+              data-pin-title="Begum Bridge"
+              data-pin-desc="Direct connectivity to Begum Bridge and central Meerut markets."
+            >
+              <span class="pin-dot"></span>
+              <span class="pin-label">Begum Bridge</span>
+            </button>
+          </div>
+          <p class="map-caption">Click any Saket landmark pin to inspect location notes.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Craftsmanship / Neighborhood Trust Feature (Cream Background) -->
+    <section class="section section-cream">
+      <div class="container editorial-split editorial-split--reverse">
+        <div class="editorial-media reveal">
+          <figure class="media-frame ratio-3-4">
+            <img
+              src="https://images.unsplash.com/photo-1759282336232-140500b6a877?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="Warm neighborhood bakery interior and pastry counter"
+              loading="lazy"
+              data-parallax="0.08"
+            />
+          </figure>
+        </div>
+
+        <div class="editorial-copy reveal" data-delay="120">
+          <p class="eyebrow">4.2★ Justdial · 7.6K+ Swiggy Ratings</p>
+          <h2>
+            Crafted Fresh Daily<br />
+            <em>for Saket &amp; Beyond</em>
+          </h2>
+          <p>
+            Highlighting local taste and warm hospitality has always been at the heart of Arora's Bakers &amp; Snacks Corner. Customers across Meerut return for our soft, airy pastries—especially our signature Pineapple, Red Velvet, and Butterscotch varieties—and our polite, attentive counter service.
+          </p>
+          <p>
+            Every cake is stored in temperature-controlled displays for peak freshness, with 100% vegetarian &amp; eggless options ready for every celebration.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. Community Photo Strip -->
+    <section id="gallery" class="section section-light">
+      <div class="container">
+        <div class="gallery-header reveal">
+          <div>
+            <p class="eyebrow">From Our Counter</p>
+            <h2>Freshly Baked Moments</h2>
+          </div>
+          <a href="tel:+917060808808" class="btn btn-outline">Call +91 70608 08808</a>
+        </div>
+
+        <div class="gallery-strip">
+          <figure class="media-frame ratio-1-1 reveal">
+            <img
+              src="https://images.unsplash.com/photo-1768057044212-e162077adbbb?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="Chilled pastry display showcase"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="media-frame ratio-1-1 reveal" data-delay="80">
+            <img
+              src="https://images.unsplash.com/photo-1581430678167-5c17b302c5e1?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="Fresh cheese burger with crisp patty"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="media-frame ratio-1-1 reveal" data-delay="160">
+            <img
+              src="https://images.unsplash.com/photo-1752169053495-7c4b56665363?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="Rich chocolate frosted cake"
+              loading="lazy"
+            />
+          </figure>
+          <figure class="media-frame ratio-1-1 reveal" data-delay="240">
+            <img
+              src="https://images.unsplash.com/photo-1761751361780-4acacf546346?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+              alt="Red velvet pastries with cream frosting"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Multi-Column Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="#top" class="brand-mark brand-mark--footer">
+            <svg class="brand-crest" viewBox="0 0 44 44" width="42" height="42" aria-hidden="true">
+              <circle cx="22" cy="22" r="20" fill="none" stroke="currentColor" stroke-width="1.25" />
+              <path d="M13 28 L22 12 L31 28 M16.5 22.5 H27.5" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" />
+              <circle cx="22" cy="31.5" r="1.4" fill="currentColor" />
+            </svg>
+            <span class="brand-text">
+              <span class="brand-name">Arora's Bakers</span>
+              <span class="brand-sub">&amp; Snacks Corner</span>
+            </span>
+          </a>
+          <address class="footer-address">
+            XPRC+5WW, Manoranjan Park<br />
+            Saket, Meerut, UP 250001<br />
+            <a href="tel:+917060808808">+91 70608 08808</a><br />
+            <span>Open Daily · Closes 9:00 PM</span>
+          </address>
+        </div>
+
+        <div class="footer-columns">
+          <div class="footer-col">
+            <h4>Cakes &amp; Pastries</h4>
+            <ul>
+              <li><a href="#offers">Chocolate Truffle</a></li>
+              <li><a href="#offers">Black Forest</a></li>
+              <li><a href="#pastries">Pineapple Pastry</a></li>
+              <li><a href="#pastries">Red Velvet Pastry</a></li>
+              <li><a href="#pastries">Butterscotch Cake</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Snacks &amp; Events</h4>
+            <ul>
+              <li><a href="#snacks">Aloo &amp; Paneer Patties</a></li>
+              <li><a href="#snacks">Veg Hot Dog &amp; Burgers</a></li>
+              <li><a href="#occasions">Custom Birthday Cakes</a></li>
+              <li><a href="#bulk">Bulk &amp; Office Boxes</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Visit &amp; Order</h4>
+            <ul>
+              <li><a href="#saket-map">Saket Location Map</a></li>
+              <li><a href="#gallery">Photo Gallery</a></li>
+              <li><button type="button" class="footer-btn-link" data-open-order>Pre-Order a Cake</button></li>
+              <li><a href="https://www.google.com/maps/search/?api=1&query=XPRC%2B5WW%2C+Saket%2C+Meerut%2C+Uttar+Pradesh+250001" target="_blank" rel="noopener noreferrer">Directions</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="tel:+917060808808">Call Store</a></li>
+              <li><a href="https://wa.me/917060808808" target="_blank" rel="noopener noreferrer">WhatsApp Order</a></li>
+              <li><a href="https://www.swiggy.com" target="_blank" rel="noopener noreferrer">Order via Swiggy</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-badges" aria-label="Bakery Highlights">
+        <span class="trust-badge">Freshly Baked Daily</span>
+        <span class="trust-badge">100% Veg &amp; Eggless Options</span>
+        <span class="trust-badge">4.2★ Justdial · 1,890+ Reviews</span>
+        <span class="trust-badge">Same-Day Meerut Pickup &amp; Delivery</span>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="currentYear"></span> Arora's Bakers &amp; Snacks Corner · Saket, Meerut.</p>
+        <p>Neighborhood Bakery &amp; Snacks Corner</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Order / Custom Cake Modal -->
+  <div class="order-modal" id="orderModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="orderModalTitle">
+    <div class="order-modal-backdrop" data-close-order></div>
+    <div class="order-modal-dialog">
+      <button type="button" class="order-modal-close" data-close-order aria-label="Close order form">&times;</button>
+      <p class="eyebrow">Direct Store Inquiry</p>
+      <h2 id="orderModalTitle">Order Cakes &amp; Snacks</h2>
+      <p class="order-modal-sub">
+        Send your request directly to Arora's Bakers &amp; Snacks Corner in Saket via WhatsApp, or call <a href="tel:+917060808808">+91 70608 08808</a>.
+      </p>
+
+      <form id="orderForm" class="order-form">
+        <div class="form-field">
+          <label for="orderItem">Item / Occasion</label>
+          <input type="text" id="orderItem" name="item" value="Custom Celebration Cake" required />
+        </div>
+        <div class="form-row">
+          <div class="form-field">
+            <label for="orderPreference">Preference</label>
+            <select id="orderPreference" name="preference">
+              <option value="100% Eggless">100% Eggless</option>
+              <option value="Regular">Regular</option>
+              <option value="Hot Snacks / Patties">Hot Snacks / Patties</option>
+            </select>
+          </div>
+          <div class="form-field">
+            <label for="orderWeight">Quantity / Weight</label>
+            <select id="orderWeight" name="weight">
+              <option value="500g / Half Kg">500g / Half Kg</option>
+              <option value="1 Kg">1 Kg</option>
+              <option value="2 Kg+">2 Kg+</option>
+              <option value="Snack Box (10+ pcs)">Snack Box (10+ pcs)</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="orderNotes">Message on Cake / Delivery Notes</label>
+          <textarea id="orderNotes" name="notes" rows="3" placeholder="E.g. Happy Birthday Aarav — pickup at 6:30 PM at Saket..."></textarea>
+        </div>
+        <div class="order-form-actions">
+          <button type="submit" class="btn btn-primary">Send on WhatsApp</button>
+          <a href="tel:+917060808808" class="btn btn-outline">Call 070608 08808</a>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
+</body>
+</html>
